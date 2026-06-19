@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizador de Tarefas</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minhas Tarefas</h1>
+        
+        <p id="msg-erro"></p>
+        
+        <div class="input-group">
+            <input type="text" id="nova-tarefa" placeholder="Digite uma nova tarefa...">
+            <button id="btn-adicionar">Adicionar</button>
+        </div>
+
+        <div class="filtros">
+            <button class="btn-filtro ativo" data-filtro="todas">Todas</button>
+            <button class="btn-filtro" data-filtro="pendentes">Pendentes</button>
+            <button class="btn-filtro" data-filtro="concluidas">Concluídas</button>
+        </div>
+
+        <ul id="lista-tarefas"></ul>
+    </div>
+
+    <script src="../JAVASCRIPT/script.js"></script>
+</body>
+</html>
